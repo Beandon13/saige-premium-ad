@@ -29,7 +29,7 @@ A high-quality 27-second promotional video for Saige AI Student Companion, built
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/saige-premium-ad.git
+git clone https://github.com/Beandon13/saige-premium-ad.git
 cd saige-premium-ad
 
 # Install dependencies
